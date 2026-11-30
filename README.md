@@ -4,7 +4,7 @@ Hi, I'm **Aya Waleed**, a Business Technology graduate (Canadian International C
 
 > All projects here are **practice/training projects** written on demo or learning applications. No real client data is included.
 
-## Portfolio at a Glance
+## Portfolio 
 
 - **234** test scenarios across **12** applications
 - **75** test cases across **8** applications
