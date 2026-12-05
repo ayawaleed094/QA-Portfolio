@@ -24,8 +24,8 @@ Hi, I'm **Aya Waleed**, a Business Technology graduate (Canadian International C
 
 | Project | Type | What's included |
 |---|---|---|
-| [Online Academy (LMS)](Agile-Projects) | Web | 9 epics, 56 user stories with acceptance criteria |
-| [E-commerce Store](Agile-Projects) | Web | 6 epics, 39 user stories with acceptance criteria |
+| [Online Academy (LMS)](Agile-Projects) | Web | 9 epics, 56 user stories with acceptance criteria (managed in Jira) |
+| [E-commerce Store](Agile-Projects) | Web | 6 epics, 39 user stories with acceptance criteria (managed in Jira) |
 
 ### Bug Reports
 
